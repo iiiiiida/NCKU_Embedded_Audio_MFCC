@@ -1,0 +1,23 @@
+# Build outputs
+Debug/
+Release/
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.o
+*.d
+
+# STM32CubeIDE / Eclipse temp files
+.metadata/
+.cache/
+*.launch
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.tmp
