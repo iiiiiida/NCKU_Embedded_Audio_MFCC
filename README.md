@@ -1,0 +1,1 @@
+# NCKU_Embedded_Audio_MFCC
